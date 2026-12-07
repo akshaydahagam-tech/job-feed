@@ -1,9 +1,13 @@
 """GET /jobs?city=Pune&q=analyst[&fresher_only=false]  ->  JSON, newest first."""
-from flask import Flask, jsonify, request
+from flask import Flask, jsonify, redirect, request
 from jobfeed.feed import load, search
 
 app = Flask(__name__)
 JOBS = load()
+
+@app.get("/")
+def index():
+    return redirect("/jobs")
 
 @app.get("/jobs")
 def jobs():
