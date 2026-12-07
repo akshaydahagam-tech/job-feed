@@ -1,3 +1,8 @@
+# job-feed
+
+- **Live API:** https://job-feed-k2kp.onrender.com/jobs
+- **GitHub Repo:** https://github.com/akshaydahagam-tech/job-feed
+
 # job-feed-starter (practice repo for a hiring task)
 
 A small Python job feed. `jobfeed/feed.py` cleans `data/jobs.json` (325 fictional posts) into a fresher-only feed.
